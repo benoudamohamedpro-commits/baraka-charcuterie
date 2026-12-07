@@ -23,4 +23,4 @@ Puis envoyer les changements sur GitHub (`git add -A`, `git commit`, `git push`)
 - Le formulaire de contact ouvre la messagerie du visiteur avec un mail prérempli vers contact@baraka-charcuterie.be (adresse aussi affichée sous « 2. Par mail »).
 - Les titres et métadonnées disent « Baraka » au lieu de « La boucherie » (nom de la boutique Shopify).
 - Le formulaire newsletter du pied de page est retiré.
-- Fait seulement ici (le 2026-12-07), pas sur Shopify : retirés du site les 4 produits « Bientôt disponible » (mini saucissons nature et piquants, saucissons en dés, saucissons gourmands en barquette) ; badge « Indisponible » sur le saucisson parmesan et truffe. À refaire après `node copier-site.mjs`.
+- Fait seulement ici (le 2026-12-07), pas sur Shopify : retirés du site les 4 produits « Bientôt disponible » (mini saucissons nature et piquants, saucissons en dés, saucissons gourmands en barquette) ; bouton gris « Indisponible » à la place de « Nous contacter » sur le saucisson parmesan et truffe (cartes et fiche). À refaire après `node copier-site.mjs`.
