@@ -307,6 +307,8 @@ async function writeExtras(pages) {
   await writeFile('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
   await writeFile('CNAME', 'baraka-charcuterie.be\n');
   await writeFile('.nojekyll', '');
+  // Validation Google Search Console (2026-12-10) : ne pas enlever, sinon le site n'est plus validé.
+  await writeFile('googlea3de6977d44866e9.html', 'google-site-verification: googlea3de6977d44866e9.html');
 }
 
 await fs.rm(OUT, { recursive: true, force: true });
