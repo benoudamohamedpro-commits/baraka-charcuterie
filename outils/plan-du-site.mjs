@@ -90,6 +90,7 @@ const ajouterLien = (html) =>
 // La page, sur le modèle de la page Contact
 const $ = cheerio.load(ajouterLien(await lire('pages/contact.html')));
 $('main').attr('data-template', 'page.sitemap').html(contenu);
+$('.breadcrumbs__list .breadcrumbs__item').last().text('Plan du site'); // fil d'Ariane : « Accueil > Plan du site »
 $('head > title').text(`Plan du site | ${NOM}`);
 const desc = `Plan du site ${NOM} : tous nos saucissons halal et notre collection de charcuterie fine halal.`;
 if (!$('meta[name="description"]').length) $('head > title').after(`\n<meta name="description" content="">`);
