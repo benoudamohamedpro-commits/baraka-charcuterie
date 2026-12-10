@@ -316,6 +316,7 @@ const pages = await copyPages();
 await copy404();
 await copyAssets();
 await writeExtras(pages);
+await import('./plan-du-site.mjs'); // page Plan du site + lien du pied de page
 await import('./icone.mjs'); // icône du site (favicon) pour Google
 console.log(`\n${pages.length} pages, ${assets.size} fichiers.`);
 if (failed.length) console.log('Échecs :\n' + failed.join('\n'));
