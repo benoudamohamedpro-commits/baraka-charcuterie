@@ -24,3 +24,4 @@ Puis envoyer les changements sur GitHub (`git add -A`, `git commit`, `git push`)
 - Les titres et métadonnées disent « Baraka » au lieu de « La boucherie » (nom de la boutique Shopify).
 - Le formulaire newsletter du pied de page est retiré.
 - Fait seulement ici (le 2026-12-07), pas sur Shopify : retirés du site les 4 produits « Bientôt disponible » (mini saucissons nature et piquants, saucissons en dés, saucissons gourmands en barquette) ; bouton gris « Bientôt disponible ! » à la place de « Nous contacter » sur le saucisson parmesan et truffe (cartes et fiche). À refaire après `node copier-site.mjs`.
+- Icône du site (favicon, pour Google et les navigateurs) : `outils/icone.mjs`, lancé à la fin de `copier-site.mjs`. Fichiers dans `outils/icone/` (faits à partir du logo, fond blanc, tailles multiples de 48 comme Google le demande). Le fichier `googlea3de6977d44866e9.html` valide le site dans la Search Console : ne pas l'enlever.
